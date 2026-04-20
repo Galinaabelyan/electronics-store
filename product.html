@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог товаров</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Меню сайта -->
+    <ul class="menu">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="product.html">Каталог</a></li>
+        <li><a href="#">Контакты</a></li>
+    </ul>
+
+    <h1>Каталог товаров</h1>
+
+    <!-- Блок фильтрации -->
+    <div class="filter">
+        <h3>Фильтр по категориям:</h3>
+        <select id="categoryFilter">
+            <option value="all">Все товары</option>
+            <option value="smartphones">Смартфоны</option>
+            <option value="laptops">Ноутбуки</option>
+            <option value="tablets">Планшеты</option>
+        </select>
+    </div>
+
+    <!-- Список товаров (каталог) -->
+    <div class="products" id="productsContainer">
+        <!-- Смартфон 1 -->
+        <div class="product-card" data-category="smartphones" data-price="29999" data-name="Смартфон SuperPhone X">
+            <h3>Смартфон SuperPhone X</h3>
+            <p>Цена: 29 999 ₽</p>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+
+        <!-- Смартфон 2 -->
+        <div class="product-card" data-category="smartphones" data-price="19999" data-name="Смартфон LightPhone">
+            <h3>Смартфон LightPhone</h3>
+            <p>Цена: 19 999 ₽</p>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+
+        <!-- Ноутбук 1 -->
+        <div class="product-card" data-category="laptops" data-price="54999" data-name="Ноутбук WorkBook Pro">
+            <h3>Ноутбук WorkBook Pro</h3>
+            <p>Цена: 54 999 ₽</p>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+
+        <!-- Ноутбук 2 -->
+        <div class="product-card" data-category="laptops" data-price="32999" data-name="Ноутбук HomeBook">
+            <h3>Ноутбук HomeBook</h3>
+            <p>Цена: 32 999 ₽</p>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+
+        <!-- Планшет -->
+        <div class="product-card" data-category="tablets" data-price="15999" data-name="Планшет TabMini">
+            <h3>Планшет TabMini</h3>
+            <p>Цена: 15 999 ₽</p>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+    </div>
+
+    <!-- Корзина -->
+    <div class="cart">
+        <h2>Корзина</h2>
+        <div id="cart-items"></div>
+        <p id="cart-total">Итого: 0 ₽</p>
+        <button id="checkout-btn" class="btn-primary">Оплатить</button>
+        <button id="clear-cart-btn" class="btn-secondary">Очистить корзину</button>
+    </div>
+
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
